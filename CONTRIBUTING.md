@@ -101,3 +101,7 @@ Before requesting review, verify all of the following:
 - [ ] Deterministic unit and/or integration tests cover both happy paths and failure/corruption edge cases.
 - [ ] An ADR in `docs/adr/` is included if the change alters architecture, consensus, storage formats, or public protocols.
 - [ ] No `.env` files, secrets, WAL/segment artifacts (`*.wal`, `*.vdsg`), or temporary directories are staged.
+
+## Code of Conduct
+
+This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md).
