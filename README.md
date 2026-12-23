@@ -1,3 +1,6 @@
+> **Field survey** — an exploration, not a shipping product.
+> The instruments that came out of this practice: [`keelway-verify`](https://github.com/creova-gif/keelway/tree/main/pkgs/keelway-evidence) · [`attestline`](https://github.com/creova-gif/attestline)
+
 # VektorDist
 
 [![CI](https://github.com/creova-gif/vektordist/actions/workflows/ci.yml/badge.svg)](https://github.com/creova-gif/vektordist/actions/workflows/ci.yml)
